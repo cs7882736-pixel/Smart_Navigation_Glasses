@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Build\\3D glasses\\My project\\Frame1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5979A25-D28A-6371-BE78-38D951441FCB}|Assembly-CSharp.csproj|c:\\build\\3d glasses\\my project\\frame1\\assets\\displaylabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5979A25-D28A-6371-BE78-38D951441FCB}|Assembly-CSharp.csproj|solutionrelative:assets\\displaylabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5979A25-D28A-6371-BE78-38D951441FCB}|Assembly-CSharp.csproj|C:\\Build\\3D glasses\\My project\\Frame1\\assets\\spawnball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5979A25-D28A-6371-BE78-38D951441FCB}|Assembly-CSharp.csproj|solutionrelative:assets\\spawnball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5979A25-D28A-6371-BE78-38D951441FCB}|Assembly-CSharp.csproj|C:\\Build\\3D glasses\\My project\\Frame1\\assets\\obstaclemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5979A25-D28A-6371-BE78-38D951441FCB}|Assembly-CSharp.csproj|solutionrelative:assets\\obstaclemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DisplayLabel.cs",
+              "DocumentMoniker": "C:\\Build\\3D glasses\\My project\\Frame1\\Assets\\DisplayLabel.cs",
+              "RelativeDocumentMoniker": "Assets\\DisplayLabel.cs",
+              "ToolTip": "C:\\Build\\3D glasses\\My project\\Frame1\\Assets\\DisplayLabel.cs",
+              "RelativeToolTip": "Assets\\DisplayLabel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T23:59:26.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpawnBall.cs",
+              "DocumentMoniker": "C:\\Build\\3D glasses\\My project\\Frame1\\Assets\\SpawnBall.cs",
+              "RelativeDocumentMoniker": "Assets\\SpawnBall.cs",
+              "ToolTip": "C:\\Build\\3D glasses\\My project\\Frame1\\Assets\\SpawnBall.cs",
+              "RelativeToolTip": "Assets\\SpawnBall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T23:39:59.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ObstacleManager.cs",
+              "DocumentMoniker": "C:\\Build\\3D glasses\\My project\\Frame1\\Assets\\ObstacleManager.cs",
+              "RelativeDocumentMoniker": "Assets\\ObstacleManager.cs",
+              "ToolTip": "C:\\Build\\3D glasses\\My project\\Frame1\\Assets\\ObstacleManager.cs",
+              "RelativeToolTip": "Assets\\ObstacleManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T17:16:25.343Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
